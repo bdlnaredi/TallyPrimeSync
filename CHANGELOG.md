@@ -2,6 +2,10 @@
 
 What changed in TallyPrimeSync, newest first. The version is the server version shown in the app under Reports. "Tally PC" is the sync on the PC that runs TallyPrime (Bahi Sync), which updates itself from the server.
 
+## 4.34.1 (28 November 2026)
+
+- **On a computer:** the new look now fits the wide screen. The Create Entries button sits at the bottom right instead of over the page, Home's tiles and notices use the full width, Analysis shows its parts in two columns, lists no longer stretch across the whole screen, and the menu on the left lists the new reports (Analysis, Day Book, Trial Balance, Sales overview, e-Invoice and e-Way).
+
 ## 4.34.0 (28 November 2026)
 
 - **Is an e-way bill or e-invoice needed?** Bahi now checks every sales invoice by the GST rules, since Tally doesn't:
