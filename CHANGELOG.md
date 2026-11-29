@@ -2,6 +2,14 @@
 
 What changed in TallyPrimeSync, newest first. The version is the server version shown in the app under Reports. "Tally PC" is the sync on the PC that runs TallyPrime (Bahi Sync), which updates itself from the server.
 
+## 4.39.0 (30 November 2026)
+
+- **WhatsApp bot on your WhatsApp Business app's own number:**
+  - **Linking:** Settings → WhatsApp statement bot → Connect WhatsApp Business app links the number already on your phone's WhatsApp Business app through Meta's official sign-up (Embedded Signup, "coexistence") with your own Meta app, so there's no provider and no monthly fee.
+  - **Day to day:** customers keep messaging the number they know, you keep using the app, and Bahi answers statement requests on the same number.
+  - **When you're chatting:** Bahi sees what you send from the phone and stays quiet in that chat for 30 minutes.
+  - **Separate number:** setting up the bot with its own number still works.
+
 ## 4.38.0 (30 November 2026)
 
 - **WhatsApp statement bot:** a customer or supplier sends "statement" (or hisab, khata, balance… in English or Hindi; your choice of words) to your business WhatsApp number, and Bahi replies by itself with their statement PDF for the year, balance, pending and overdue bills and their customer link. They're found by the mobile number on their ledger in Tally.
