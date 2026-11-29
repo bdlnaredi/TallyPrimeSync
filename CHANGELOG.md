@@ -2,6 +2,10 @@
 
 What changed in TallyPrimeSync, newest first. The version is the server version shown in the app under Reports. "Tally PC" is the sync on the PC that runs TallyPrime (Bahi Sync), which updates itself from the server.
 
+## 4.37.0 (29 November 2026)
+
+- **Logo and signature:** Settings → Logo and signature (owner only, per company). The logo prints at the top left of invoices, quotations, vouchers, ledger statements and price lists; the signature above "Authorised Signatory" on invoices, quotations and vouchers. A photo of a signature on white paper prints as ink only (the paper becomes see-through), and empty edges are trimmed.
+
 ## 4.36.0 (29 November 2026)
 
 - **Interest as Tally works it out:** each party ledger has an **Interest** tab with an on/off switch and Tally's parameters:
