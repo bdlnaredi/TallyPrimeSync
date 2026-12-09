@@ -2,6 +2,13 @@
 
 What changed in TallyPrimeSync, newest first. The version is the server version shown in the app under Reports. "Tally PC" is the sync on the PC that runs TallyPrime (Bahi Sync), which updates itself from the server.
 
+## 4.45.0 (9 December 2026)
+
+- **Holidays on the business page** (Settings → Business web page → Holidays):
+  - Weekly offs, offs every other week, monthly offs (like 2nd and 4th Saturday, or the 1st of every month), and one-off dates.
+  - **Amavasya** and **Purnima**: Bahi works out each new and full moon date itself.
+  - The page shows **Open today** or **Closed today**, the days you're closed, and the coming holidays.
+
 ## 4.44.0 (30 November 2026)
 
 - **Home page at the main address:** someone who isn't logged in now sees your business home page instead of the sign-in. A **Login** button at the top opens the sign-in (`/login`). After logging in you're back at the main address in the app, and logging out brings you back to the home page. The Android app still opens its sign-in directly. The offline copy of the app is never replaced by the home page.
