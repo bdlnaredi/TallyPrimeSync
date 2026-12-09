@@ -2,6 +2,13 @@
 
 What changed in TallyPrimeSync, newest first. The version is the server version shown in the app under Reports. "Tally PC" is the sync on the PC that runs TallyPrime (Bahi Sync), which updates itself from the server.
 
+## 4.48.0 (9 December 2026)
+
+- **Customer links in Hindi:** customers tap **हिन्दी** at the top of their page.
+  - **On the page:** labels and dates are in Hindi, debit and credit show as नामे and जमा, and voucher types are translated, such as बिक्री and प्राप्ति. Names stay as in Tally.
+  - **Statement PDF:** it comes in Hindi too.
+  - **Remembered:** the page keeps the choice on the customer's phone, and `?lang=hi` on a link opens it in Hindi.
+
 ## 4.47.0 (9 December 2026)
 
 - **Receipts and invoices by email** (Settings → Email receipts and invoices):
