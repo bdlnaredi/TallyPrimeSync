@@ -29,6 +29,7 @@ On a computer, Bahi switches to a wide layout with a menu down the left:
 - **Ledgers:** sort by name, balance or recent activity. Search any ledger and see the full statement with running balance. Call, WhatsApp, or share a PDF.
 - **Vouchers:** search by party, voucher number, amount or narration. Open any voucher as an invoice with items, GST, bill references and narration.
 - **Dues:** bill-wise receivables and payables with ageing (0-30, 31-60, 61-90 and 90+ days), overdue amounts, and WhatsApp payment reminders that list the overdue bills.
+- **Receipts and invoices by email:** each payment and sales invoice emailed to the party with its PDF; customers give or change their email on their customer link.
 - **Business web page:** a public home page for your business, plus a privacy policy and a data deletion page (what Meta asks for), with no login needed.
 - **CRM:** follow-ups for you and your staff, enquiries (leads) from first call to a new party in Tally, a timeline on every party's ledger (bills, payments, notes, calls, WhatsApp), and a WhatsApp inbox to read and reply to customers from Bahi, and festival greetings (a card with your logo, and a message to each customer in one tap).
 - **Stock:** quantity, rate and value of every item, plus item movements, and **stock by godown**.
