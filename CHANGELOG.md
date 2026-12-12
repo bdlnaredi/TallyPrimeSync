@@ -2,6 +2,10 @@
 
 What changed in TallyPrimeSync, newest first. The version is the server version shown in the app under Reports. "Tally PC" is the sync on the PC that runs TallyPrime (Bahi Sync), which updates itself from the server.
 
+## 4.55.1 (12 December 2026)
+
+- **New Bahi logo:** "BAHI" in bold green with a green line under it. It's the app icon on the phone (home-screen app and Android app), in the browser tab, on the Bahi Sync installer and tray on the Tally PC, at the top of the computer menu and on the login screen. The logo files (PNG, JPG and SVG) are in `docs/brand`.
+
 ## 4.55.0 (12 December 2026)
 
 - **Check internet** in Settings → Backups: tests whether the server can reach Google, OneDrive, WhatsApp, Telegram and GitHub, each address over IPv4 and IPv6, and says plainly what's wrong (no internet, DNS, or only Google blocked by a firewall, VPN or ad-blocker). It runs by itself when the Google sign-in can't reach Google.
