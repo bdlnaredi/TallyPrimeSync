@@ -2,6 +2,10 @@
 
 What changed in TallyPrimeSync, newest first. The version is the server version shown in the app under Reports. "Tally PC" is the sync on the PC that runs TallyPrime (Bahi Sync), which updates itself from the server.
 
+## 4.51.0 (12 December 2026)
+
+- **Business web page:** a switch to show or hide your WhatsApp number (and the WhatsApp us button) on the website, and a box to type the number if it isn't the one connected to Bahi.
+
 ## 4.50.1 (10 December 2026)
 
 - **e-Way Bill page:** now has the QR code at the top right, as on the official print (e-way bill number, the generator's GSTIN and the generation date and time), and the e-way bill number as a barcode at the bottom.
